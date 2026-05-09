@@ -1,0 +1,21 @@
+# Local agent/runtime noise
+.DS_Store
+Thumbs.db
+
+# Common local-only data/artifacts
+raw/
+data/
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+build/
+
